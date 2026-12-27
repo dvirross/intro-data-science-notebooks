@@ -85,11 +85,19 @@ Four lessons on data too large to handle in one piece: real NYC yellow taxi trip
 | [Parquet and SQL on Files: DuckDB](https://dvirross.com/courses/intro-data-science/large-data-parquet-duckdb) | [English](https://colab.research.google.com/github/dvirross/intro-data-science-notebooks/blob/main/large-data-parquet-duckdb.ipynb) · [Hebrew](https://colab.research.google.com/github/dvirross/intro-data-science-notebooks/blob/main/large-data-parquet-duckdb.he.ipynb) | [English](https://colab.research.google.com/github/dvirross/intro-data-science-notebooks/blob/main/large-data-parquet-duckdb-solutions.ipynb) · [Hebrew](https://colab.research.google.com/github/dvirross/intro-data-science-notebooks/blob/main/large-data-parquet-duckdb-solutions.he.ipynb) |
 | [Polars, Dask and Choosing a Tool](https://dvirross.com/courses/intro-data-science/large-data-polars-dask) | [English](https://colab.research.google.com/github/dvirross/intro-data-science-notebooks/blob/main/large-data-polars-dask.ipynb) · [Hebrew](https://colab.research.google.com/github/dvirross/intro-data-science-notebooks/blob/main/large-data-polars-dask.he.ipynb) | [English](https://colab.research.google.com/github/dvirross/intro-data-science-notebooks/blob/main/large-data-polars-dask-solutions.ipynb) · [Hebrew](https://colab.research.google.com/github/dvirross/intro-data-science-notebooks/blob/main/large-data-polars-dask-solutions.he.ipynb) |
 
+## Visualization (unit 6)
+
+Each notebook is generated from its lesson page, so the tasks have the same numbers, wording and expected output on the page and in the notebook. The first cells import what is needed (seaborn and matplotlib for the charts) and download the CSV files from the course site.
+
+| Lesson | Tasks | Solutions |
+|---|---|---|
+| [How Values Are Distributed: Histograms and Density](https://dvirross.com/courses/intro-data-science/visualization-distributions) | [English](https://colab.research.google.com/github/dvirross/intro-data-science-notebooks/blob/main/visualization-distributions.ipynb) · [Hebrew](https://colab.research.google.com/github/dvirross/intro-data-science-notebooks/blob/main/visualization-distributions.he.ipynb) | [English](https://colab.research.google.com/github/dvirross/intro-data-science-notebooks/blob/main/visualization-distributions-solutions.ipynb) · [Hebrew](https://colab.research.google.com/github/dvirross/intro-data-science-notebooks/blob/main/visualization-distributions-solutions.he.ipynb) |
+
 ## Data
 
 The notebooks download the course database from the public site: `https://dvirross.com/materials/courses/intro-data-science/sql-practice.sqlite`. The table `daily_ridership` holds 731 real days (2011 and 2012) of the Capital Bikeshare system, from the UCI Bike Sharing dataset (Fanaee-T and Gama, 2013), licensed CC BY 4.0.
 
-The tabular notebooks download CSV files from `https://dvirross.com/materials/courses/intro-data-science/`; each file has a text file with its source and license next to it on the site (for example `auto-mpg-README.txt`). The large-data notebooks download the original files from their publishers.
+The tabular and the visualization notebooks download CSV files from `https://dvirross.com/materials/courses/intro-data-science/`; each file has a text file with its source and license next to it on the site (for example `auto-mpg-README.txt`). The large-data notebooks download the original files from their publishers.
 
 ## Rights
 
@@ -169,3 +177,11 @@ The notebooks are by Dvir Ross, all rights reserved unless a license file says o
 | [לא טוענים הכול: קריאה במקטעים](https://dvirross.com/he/courses/intro-data-science/large-data-chunks) | [עברית](https://colab.research.google.com/github/dvirross/intro-data-science-notebooks/blob/main/large-data-chunks.he.ipynb) · [אנגלית](https://colab.research.google.com/github/dvirross/intro-data-science-notebooks/blob/main/large-data-chunks.ipynb) | [עברית](https://colab.research.google.com/github/dvirross/intro-data-science-notebooks/blob/main/large-data-chunks-solutions.he.ipynb) · [אנגלית](https://colab.research.google.com/github/dvirross/intro-data-science-notebooks/blob/main/large-data-chunks-solutions.ipynb) |
 | [פורמט Parquet ו־SQL על קבצים: DuckDB](https://dvirross.com/he/courses/intro-data-science/large-data-parquet-duckdb) | [עברית](https://colab.research.google.com/github/dvirross/intro-data-science-notebooks/blob/main/large-data-parquet-duckdb.he.ipynb) · [אנגלית](https://colab.research.google.com/github/dvirross/intro-data-science-notebooks/blob/main/large-data-parquet-duckdb.ipynb) | [עברית](https://colab.research.google.com/github/dvirross/intro-data-science-notebooks/blob/main/large-data-parquet-duckdb-solutions.he.ipynb) · [אנגלית](https://colab.research.google.com/github/dvirross/intro-data-science-notebooks/blob/main/large-data-parquet-duckdb-solutions.ipynb) |
 | [הספריות Polars ו־Dask ובחירת כלי](https://dvirross.com/he/courses/intro-data-science/large-data-polars-dask) | [עברית](https://colab.research.google.com/github/dvirross/intro-data-science-notebooks/blob/main/large-data-polars-dask.he.ipynb) · [אנגלית](https://colab.research.google.com/github/dvirross/intro-data-science-notebooks/blob/main/large-data-polars-dask.ipynb) | [עברית](https://colab.research.google.com/github/dvirross/intro-data-science-notebooks/blob/main/large-data-polars-dask-solutions.he.ipynb) · [אנגלית](https://colab.research.google.com/github/dvirross/intro-data-science-notebooks/blob/main/large-data-polars-dask-solutions.ipynb) |
+
+## ויזואליזציה (יחידה 6)
+
+כל מחברת נגזרת מדף השיעור שלה, ולכן למשימות אותו מספר, ניסוח ופלט צפוי בדף ובמחברת. התאים הראשונים מייבאים את מה שצריך (הספריות seaborn ו־matplotlib לתרשימים) ומורידים את קובצי ה־CSV מאתר הקורס.
+
+| שיעור | משימות | פתרונות |
+|---|---|---|
+| [איך ערכים מתפלגים: היסטוגרמה וצפיפות](https://dvirross.com/he/courses/intro-data-science/visualization-distributions) | [עברית](https://colab.research.google.com/github/dvirross/intro-data-science-notebooks/blob/main/visualization-distributions.he.ipynb) · [אנגלית](https://colab.research.google.com/github/dvirross/intro-data-science-notebooks/blob/main/visualization-distributions.ipynb) | [עברית](https://colab.research.google.com/github/dvirross/intro-data-science-notebooks/blob/main/visualization-distributions-solutions.he.ipynb) · [אנגלית](https://colab.research.google.com/github/dvirross/intro-data-science-notebooks/blob/main/visualization-distributions-solutions.ipynb) |
